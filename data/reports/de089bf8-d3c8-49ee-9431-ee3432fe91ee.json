@@ -1,0 +1,214 @@
+{
+  "filename": "KUKKULURU_JOSHNA_resume_copy.pdf",
+  "analysis": {
+    "id": "de089bf8-d3c8-49ee-9431-ee3432fe91ee",
+    "created_at": "07 May 2026, 08:38 PM",
+    "selected_role": "Data Analyst",
+    "word_count": 348,
+    "candidate_type": "Experienced",
+    "scores": {
+      "resume": 72,
+      "ats": 100,
+      "grammar": 76,
+      "skill": 56,
+      "section": 83,
+      "hiring_chance": 58
+    },
+    "skills_found": [
+      "communication",
+      "css",
+      "excel",
+      "flask",
+      "html",
+      "leadership",
+      "python",
+      "teamwork"
+    ],
+    "missing_skills": [
+      "business intelligence",
+      "dashboard",
+      "data cleaning",
+      "data visualization",
+      "pandas",
+      "power bi",
+      "sql",
+      "statistics",
+      "tableau"
+    ],
+    "recommended_skills": [
+      "business intelligence",
+      "dashboard",
+      "data cleaning",
+      "data visualization",
+      "pandas",
+      "power bi",
+      "sql",
+      "statistics"
+    ],
+    "role_match": {
+      "role": "Data Analyst",
+      "percentage": 18,
+      "matched": [
+        "excel",
+        "python"
+      ],
+      "missing": [
+        "business intelligence",
+        "dashboard",
+        "data cleaning",
+        "data visualization",
+        "pandas",
+        "power bi",
+        "sql",
+        "statistics",
+        "tableau"
+      ],
+      "recommended": [
+        "business intelligence",
+        "dashboard",
+        "data cleaning",
+        "data visualization",
+        "pandas",
+        "power bi",
+        "sql",
+        "statistics"
+      ],
+      "certifications": [
+        "Google Data Analytics",
+        "Microsoft Power BI Data Analyst",
+        "Tableau Desktop Specialist",
+        "IBM Data Analyst"
+      ],
+      "companies": [
+        "Deloitte",
+        "EY",
+        "KPMG",
+        "Tiger Analytics",
+        "Capgemini"
+      ],
+      "project_ideas": [
+        "Sales KPI dashboard",
+        "Customer segmentation analysis",
+        "Automated Excel reporting pipeline"
+      ]
+    },
+    "sections": {
+      "present": {
+        "Education": true,
+        "Skills": true,
+        "Projects": true,
+        "Experience": true,
+        "Certifications": true,
+        "Achievements": false
+      },
+      "missing": [
+        "Achievements"
+      ]
+    },
+    "grammar": {
+      "issues": [
+        "Capitalize the pronoun 'I'.",
+        "Shorten long sentences for better readability."
+      ],
+      "score": 76
+    },
+    "repeated_words": [
+      {
+        "word": "programming",
+        "count": 5
+      },
+      {
+        "word": "data",
+        "count": 5
+      },
+      {
+        "word": "python",
+        "count": 5
+      },
+      {
+        "word": "learning",
+        "count": 4
+      },
+      {
+        "word": "science",
+        "count": 4
+      },
+      {
+        "word": "essential",
+        "count": 4
+      },
+      {
+        "word": "cisco",
+        "count": 4
+      },
+      {
+        "word": "networking",
+        "count": 4
+      }
+    ],
+    "weak_action_words": [],
+    "formatting_issues": [],
+    "length_feedback": {
+      "status": "Good",
+      "message": "Resume length is suitable for most ATS and recruiter reviews."
+    },
+    "strengths": [
+      "Detected 8 relevant skills including communication, css, excel, flask, html.",
+      "ATS readability looks strong with clear keyword signals.",
+      "Project section helps demonstrate practical ability."
+    ],
+    "weaknesses": [
+      "Missing important resume sections: Achievements.",
+      "Skill alignment is below the target level for Data Analyst.",
+      "Grammar and readability need polishing."
+    ],
+    "suggestions": [
+      "Add role keywords such as business intelligence, dashboard, data cleaning, data visualization, pandas in skills, projects, or experience.",
+      "Create clear sections for Achievements.",
+      "Use measurable achievements, for example 'improved model accuracy by 12%' or 'reduced page load time by 30%'.",
+      "Mirror important job description keywords naturally in the summary, skills, and project bullets."
+    ],
+    "career_suggestions": [
+      "Prioritize learning business intelligence, dashboard, data cleaning over the next 30 days.",
+      "Build one portfolio project that solves a real data analyst problem from data collection to final presentation.",
+      "Add measurable outcomes to each project or internship bullet.",
+      "Keep a one-page version ready for campus placements and a detailed version for experienced applications."
+    ],
+    "interview_tips": [
+      "Prepare a 60-second answer for 'Tell me about yourself' tailored to Data Analyst.",
+      "Practice explaining your best project with problem, approach, tools, result, and lessons learned.",
+      "Review role-specific fundamentals and keep 2-3 stories ready for teamwork, challenge, and leadership questions."
+    ],
+    "certifications": [
+      "Google Data Analytics",
+      "Microsoft Power BI Data Analyst",
+      "Tableau Desktop Specialist",
+      "IBM Data Analyst"
+    ],
+    "companies": [
+      "Deloitte",
+      "EY",
+      "KPMG",
+      "Tiger Analytics",
+      "Capgemini"
+    ],
+    "project_ideas": [
+      "Sales KPI dashboard",
+      "Customer segmentation analysis",
+      "Automated Excel reporting pipeline"
+    ],
+    "headline": "Results-driven Data Analyst with strengths in communication, css, excel",
+    "summary": "Professional targeting Data Analyst opportunities with hands-on exposure to communication, css, excel, flask, html, leadership. Focused on building practical solutions, communicating clearly, and improving outcomes through measurable work.",
+    "keyword_optimization": [
+      "Use keyword 'business intelligence' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'dashboard' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'data cleaning' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'data visualization' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'pandas' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'power bi' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'sql' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'statistics' naturally in a project, skill, or experience bullet."
+    ],
+    "resume_preview": "KUKKULURU  JOSHN A \n \n josh7775067@gmail.com  \n 9550902620  \nhttps://www.linkedin.com/in/kukkuluru -joshna -b72ba4325  \n 10-6-40, Kailash nagar, New Gajuwaka, Vishakapatnam  \nCareer  Objective  \nAspiring BCA student with a passion for technology, eager to develop \nprogramming  and analytical  skills.  Currently  learning  C programming \nand exploring  data science concepts.  Looking  forward to applying  my \nknowledge in real -world applications.  \nSummary  \nEnthusiastic and detail -oriented BCA Data Science student at Aditya Degree College with strong \nskills in programming (C, Python, R) and data analysis. Certified in Excel, Mepro Pearson, and \nTyping with hands -on experience in projects like Library Book Reco mmendation System , \npassionate about learning emerging technologies, problem -solving and building a successful \ncareer in Data science and Software Development, Strong communication, Teamwork and \nanalytical abilities with a consistent academic record and de dication toward continuous growth  \nEducation  \nBachelor  of Computer  Applications  -Data science (BCA -DS) \n       Aditya Degree College | Second year  \n   Intermediate (10+2)  \n       Master minds junior college,  Gajuwaka  \nPercentage:97.6%  \n  SSC \nSri Srinivasa public school, Gajuwaka  \nPercentage: 82.17%  \n\nPROJECTS  \nLIBRARY BOOK RECOMMANDATION SYSYTEM  \n\u2022 Developed using Python, CSV, Flask, and HTML/CSS.  \n\u2022 Recommends books based on genre with an interactive user interface.  \n\u2022 Implemented features like dropdown selection, animated balloon effect, and light/dark \nmode toggle for better user experience.  \nTechnical  Skills  \n\u2022 C Programming  (Learning)  \n\u2022 MS Office  (Basic)  \n\u2022 Typing  (Lower  Grade)  \n\u2022 Excel  \n\u2022 Html & CSS  \n\u2022 Python  \n\u2022 R (Basics)  \nCertifications  \n\u2022 Pearson  Mepro  in English  and Communication  Skills  \n\u2022 Typing  (Lower  Grade) - State board of technical education and training  \n\u2022 Excel  certificate \u2013 Coursera Project Network  \n\u2022 Python essential 1 - Cisco Networking Academy  \n\u2022 Python essential 2 - Cisco Networking Academy  \n\u2022 C essential 1 - Cisco Networking Academy  \n\u2022 C essential 2 - Cisco Networking Academy  \n\u2022 Certificate of Appreciation \u2013 Adhoc Aditya Tech Fusion Hackathon (Web Development)  \nLanguages  Known  \n\u2022 Telugu  and English  \nHobbies  & Interests  \n\u2022 Searching for Technical updates  \n\u2022 Watching movies  \n\u2022 Listening  to music  \n\u2022 Playing indoor games  \n\u2022 Learning Computer -Related Content  \n\u2022 Surfing social media  \n\u2022 Gaining knowledge of programming languages  \nBehavi oural  skills  \n\u2022 Leadership  skills  \n\u2022 Time management  \n\u2022 Team  managing  skill s \nDeclaration  \n       I hereby  declare  that  all the information  provided  above  is true  to the best  of my          \nknowledge and bel ief"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "filename": "joshnaresume_1.pdf",
+  "analysis": {
+    "id": "c1eaca35-cd78-42ff-aa53-21eaaec25cc4",
+    "created_at": "07 May 2026, 08:34 PM",
+    "selected_role": "Data Scientist",
+    "word_count": 263,
+    "candidate_type": "Experienced",
+    "scores": {
+      "resume": 82,
+      "ats": 91,
+      "grammar": 84,
+      "skill": 100,
+      "section": 83,
+      "hiring_chance": 73
+    },
+    "skills_found": [
+      "communication",
+      "css",
+      "data analysis",
+      "excel",
+      "flask",
+      "git",
+      "html",
+      "java",
+      "machine learning",
+      "numpy",
+      "pandas",
+      "python",
+      "scikit-learn",
+      "tableau",
+      "teamwork"
+    ],
+    "missing_skills": [
+      "data visualization",
+      "deep learning",
+      "nlp",
+      "power bi",
+      "sql",
+      "statistics",
+      "tensorflow"
+    ],
+    "recommended_skills": [
+      "data visualization",
+      "deep learning",
+      "nlp",
+      "power bi",
+      "sql",
+      "statistics",
+      "tensorflow"
+    ],
+    "role_match": {
+      "role": "Data Scientist",
+      "percentage": 50,
+      "matched": [
+        "excel",
+        "machine learning",
+        "numpy",
+        "pandas",
+        "python",
+        "scikit-learn",
+        "tableau"
+      ],
+      "missing": [
+        "data visualization",
+        "deep learning",
+        "nlp",
+        "power bi",
+        "sql",
+        "statistics",
+        "tensorflow"
+      ],
+      "recommended": [
+        "data visualization",
+        "deep learning",
+        "nlp",
+        "power bi",
+        "sql",
+        "statistics",
+        "tensorflow"
+      ],
+      "certifications": [
+        "Google Advanced Data Analytics",
+        "IBM Data Science Professional Certificate",
+        "Microsoft Power BI Data Analyst",
+        "AWS Machine Learning Specialty"
+      ],
+      "companies": [
+        "Fractal",
+        "Mu Sigma",
+        "Google",
+        "Amazon",
+        "TCS AI"
+      ],
+      "project_ideas": [
+        "Customer churn prediction dashboard",
+        "End-to-end recommendation system",
+        "NLP sentiment analysis on product reviews"
+      ]
+    },
+    "sections": {
+      "present": {
+        "Education": true,
+        "Skills": true,
+        "Projects": true,
+        "Experience": true,
+        "Certifications": true,
+        "Achievements": false
+      },
+      "missing": [
+        "Achievements"
+      ]
+    },
+    "grammar": {
+      "issues": [
+        "Shorten long sentences for better readability."
+      ],
+      "score": 84
+    },
+    "repeated_words": [
+      {
+        "word": "data",
+        "count": 12
+      },
+      {
+        "word": "python",
+        "count": 8
+      },
+      {
+        "word": "science",
+        "count": 6
+      },
+      {
+        "word": "using",
+        "count": 6
+      },
+      {
+        "word": "analysis",
+        "count": 4
+      },
+      {
+        "word": "flask",
+        "count": 4
+      },
+      {
+        "word": "recommendation",
+        "count": 4
+      },
+      {
+        "word": "development",
+        "count": 4
+      }
+    ],
+    "weak_action_words": [],
+    "formatting_issues": [
+      "Add a reachable phone number in the header."
+    ],
+    "length_feedback": {
+      "status": "Too Short",
+      "message": "Add stronger project, impact, and responsibility details."
+    },
+    "strengths": [
+      "Detected 15 relevant skills including communication, css, data analysis, excel, flask.",
+      "ATS readability looks strong with clear keyword signals.",
+      "Project section helps demonstrate practical ability."
+    ],
+    "weaknesses": [
+      "Missing important resume sections: Achievements.",
+      "Add a reachable phone number in the header.",
+      "Skill alignment is below the target level for Data Scientist.",
+      "Grammar and readability need polishing."
+    ],
+    "suggestions": [
+      "Add role keywords such as data visualization, deep learning, nlp, power bi, sql in skills, projects, or experience.",
+      "Create clear sections for Achievements.",
+      "Expand project descriptions using action, task, result, and measurable impact.",
+      "Fix formatting basics first: Add a reachable phone number in the header.",
+      "Use measurable achievements, for example 'improved model accuracy by 12%' or 'reduced page load time by 30%'.",
+      "Mirror important job description keywords naturally in the summary, skills, and project bullets."
+    ],
+    "career_suggestions": [
+      "Prioritize learning data visualization, deep learning, nlp over the next 30 days.",
+      "Build one portfolio project that solves a real data scientist problem from data collection to final presentation.",
+      "Add measurable outcomes to each project or internship bullet.",
+      "Keep a one-page version ready for campus placements and a detailed version for experienced applications."
+    ],
+    "interview_tips": [
+      "Prepare a 60-second answer for 'Tell me about yourself' tailored to Data Scientist.",
+      "Practice explaining your best project with problem, approach, tools, result, and lessons learned.",
+      "Review role-specific fundamentals and keep 2-3 stories ready for teamwork, challenge, and leadership questions."
+    ],
+    "certifications": [
+      "Google Advanced Data Analytics",
+      "IBM Data Science Professional Certificate",
+      "Microsoft Power BI Data Analyst",
+      "AWS Machine Learning Specialty"
+    ],
+    "companies": [
+      "Fractal",
+      "Mu Sigma",
+      "Google",
+      "Amazon",
+      "TCS AI"
+    ],
+    "project_ideas": [
+      "Customer churn prediction dashboard",
+      "End-to-end recommendation system",
+      "NLP sentiment analysis on product reviews"
+    ],
+    "headline": "Results-driven Data Scientist with strengths in communication, css, data analysis",
+    "summary": "Professional targeting Data Scientist opportunities with hands-on exposure to communication, css, data analysis, excel, flask, git. Focused on building practical solutions, communicating clearly, and improving outcomes through measurable work.",
+    "keyword_optimization": [
+      "Use keyword 'data visualization' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'deep learning' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'nlp' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'power bi' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'sql' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'statistics' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'tensorflow' naturally in a project, skill, or experience bullet."
+    ],
+    "resume_preview": "Joshna Kukkuluru\nVishakhapatnam, Andhra Pradesh, India\nEmail: josh7775067@gmail.com\nLinkedIn:linkedin.com/in/joshna-kukkuluru-b72ba4325\nAddress:Kailash Nagar, Gajuwaka\nProfessional Summary\nMotivated BCA Data Science student with hands-on experience in Python, data analysis, Flask\napplications, and solving real-world problems. Built an end-to-end Library Book Recommendation\nSystem using Python, Flask, CSV, and HTML/CSS. Strong foundation in analytical thinking, de-\nbugging, research, and communication. Seeking internship or entry-level opportunities in Software\nEngineering, Data Analytics, or Data Science at Google.\nTechnical Skills\nProgramming:Python, Java, C, HTML, CSSData Science:Pandas, NumPy, Scikit-learn (be-\nginner), EDA, statisticsData Tools:Excel, Tableau, MySQL WorkbenchDeveloper Skills:Git,\nAPIs, debugging, clean code practicesSoft Skills:Problem-solving, communication, teamwork,\nanalytical thinkingLanguages:Telugu, English\nProjects\nLibrary Book Recommendation System \u2014 Python, Flask, CSV, HTML/CSS\n\u2022Built a genre-based recommendation system handling 100+ book records with dynamic fil-\ntering using Python and Flask.\n\u2022Implemented interactive UI with dropdown filters, dark/light mode, and responsive layouts.\n\u2022Designed a recommendation logic using CSV-based structured data.\n\u2022Improved user experience with clean routing, better search flow, and tested components.\n\u2022Demonstrates software development, API handling, and data analysis fundamentals.\nEducation\nAditya Degree College, VisakhapatnamBCA \u2013 Data Science (Expected 2027)\nCertifications\n\u2022Exploratory vs Confirmatory Data Analysis Using Python\n\u2022Data Visualization in Tableau: Dashboards & Stories\n\u2022Database Creation & Modeling Using MySQL Workbench\n\u2022Python for Data Science, AI & Development\n\u2022Introduction to Data Analysis Using Excel\n\u2022Cisco Networking Academy: Python Essentials, C Essentials\n\u2022English Communication Skills (MePro Pearson)\n\u2022Typing Certification (Lower Grade)\nInterests\nData Science, Machine Learning, Programming, Software Development, Web Development, Emerg-\ning Technologies"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "description": "Sample job-role skill dataset used by the Smart Resume Analyzer.",
+  "roles": {
+    "Data Scientist": ["python", "sql", "statistics", "machine learning", "pandas", "numpy", "power bi"],
+    "Web Developer": ["html", "css", "javascript", "react", "node.js", "rest api", "git"],
+    "Software Engineer": ["java", "python", "data structures", "algorithms", "sql", "system design"],
+    "UI/UX Designer": ["figma", "wireframing", "prototyping", "ux research", "accessibility"],
+    "Data Analyst": ["sql", "excel", "power bi", "tableau", "python", "dashboard"],
+    "AI Engineer": ["python", "machine learning", "deep learning", "nlp", "pytorch", "llm"],
+    "Cyber Security": ["network security", "linux", "penetration testing", "siem", "cloud security"],
+    "Custom Role Examples": ["aws", "devops", "flutter", "android", "data engineering", "blockchain", "sap", "ethical hacking", "prompt engineering"]
+  },
+  "dynamic_domains": {
+    "AWS Cloud Engineer": ["aws", "ec2", "s3", "lambda", "iam", "vpc", "docker", "kubernetes", "linux"],
+    "DevOps Engineer": ["ci/cd", "docker", "kubernetes", "jenkins", "terraform", "ansible", "prometheus"],
+    "Prompt Engineer": ["prompt engineering", "generative ai", "llm", "rag", "langchain", "python"],
+    "Data Engineer": ["python", "sql", "spark", "hadoop", "airflow", "etl", "aws"]
+  }
+}

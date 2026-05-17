@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Error | Smart Resume Analyzer{% endblock %}
+
+{% block content %}
+<section class="page-hero compact">
+    <span class="section-kicker">Error</span>
+    <h1>{{ message }}</h1>
+    <p>Please return to upload and try another PDF resume.</p>
+    <a class="btn primary" href="{{ url_for('upload_page') }}">Upload Again</a>
+</section>
+{% endblock %}

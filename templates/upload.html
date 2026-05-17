@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Upload Resume | Smart Resume Analyzer{% endblock %}
+
+{% block content %}
+<section class="page-hero compact">
+    <span class="section-kicker">Upload</span>
+    <h1>Analyze your resume in seconds.</h1>
+    <p>Choose a target role, upload a PDF resume, and receive a complete AI-style analysis dashboard.</p>
+</section>
+
+<section class="upload-shell">
+    <form class="upload-card glass" action="{{ url_for('analyze') }}" method="POST" enctype="multipart/form-data">
+        <label for="job_role">Target Job Role</label>
+        <select id="job_role" name="job_role">
+            {% for role in roles %}
+                <option value="{{ role }}">{{ role }}</option>
+            {% endfor %}
+        </select>
+
+        <div class="role-search">
+            <label for="custom_role">Search or Type Custom Role</label>
+            <input id="custom_role" name="custom_role" type="text" list="role_suggestions" placeholder="Example: AWS Cloud Engineer, DevOps Engineer, Prompt Engineer">
+            <datalist id="role_suggestions">
+                {% for role in role_suggestions %}
+                    <option value="{{ role }}"></option>
+                {% endfor %}
+            </datalist>
+            <small>Leave this blank to use the selected predefined role. Type anything here to analyze for a custom role.</small>
+        </div>
+
+        <label class="drop-zone" for="resume">
+            <input id="resume" name="resume" type="file" accept=".pdf" required>
+            <span class="upload-icon">⇧</span>
+            <strong>Drag and drop your PDF resume</strong>
+            <small>or click to browse files up to 8 MB</small>
+            <em class="file-name">No file selected</em>
+        </label>
+
+        <button class="btn primary submit-btn" type="submit">
+            <span>Analyze Resume</span>
+            <span class="mini-spinner"></span>
+        </button>
+    </form>
+
+    <aside class="upload-side glass">
+        <h2>What you will get</h2>
+        <ul>
+            <li>Resume score and ATS compatibility score</li>
+            <li>Skill match percentage for your selected role</li>
+            <li>Missing sections, weak words, grammar checks, and repeated words</li>
+            <li>Career roadmap, interview prep, certifications, and companies</li>
+            <li>Downloadable analysis report</li>
+            <li>Custom role intelligence with autocomplete and dynamic skills</li>
+            <li>Role detection, roadmap, interview questions, and PDF exports</li>
+        </ul>
+    </aside>
+</section>
+{% endblock %}

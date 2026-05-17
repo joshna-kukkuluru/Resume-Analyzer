@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Smart Resume Analyzer{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <nav class="navbar glass">
+        <a class="brand" href="{{ url_for('home') }}">
+            <span class="brand-mark">AI</span>
+            <span>Smart Resume Analyzer</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+        <div class="nav-links">
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('upload_page') }}">Upload</a>
+            <a href="{{ url_for('about') }}">About</a>
+            <a href="#contact">Contact</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle theme">◐</button>
+        </div>
+    </nav>
+
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            <div class="flash-wrap">
+                {% for message in messages %}
+                    <div class="flash">{{ message }}</div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer" id="contact">
+        <div>
+            <h3>Smart Resume Analyzer</h3>
+            <p>AI-assisted resume scoring, ATS checks, role matching, and career guidance for modern job seekers.</p>
+        </div>
+        <div class="footer-grid">
+            <span>Email: hello@resumeai.local</span>
+            <span>Built with Flask, HTML, CSS, and JavaScript</span>
+            <span>Presentation-ready student project</span>
+        </div>
+    </footer>
+</body>
+</html>

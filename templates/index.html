@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Smart Resume Analyzer | Home{% endblock %}
+
+{% block content %}
+<section class="hero section-band">
+    <div class="hero-copy">
+        <span class="eyebrow">AI resume intelligence</span>
+        <h1>Smart Resume Analyzer</h1>
+        <p>Upload your PDF resume and get a professional dashboard with ATS score, skill gap analysis, career suggestions, interview tips, and a downloadable improvement report.</p>
+        <div class="hero-actions">
+            <a class="btn primary" href="{{ url_for('upload_page') }}">Upload Resume</a>
+            <a class="btn ghost" href="#features">Explore Features</a>
+        </div>
+    </div>
+    <div class="hero-visual glass">
+        <div class="resume-sheet">
+            <div class="sheet-line wide"></div>
+            <div class="sheet-line"></div>
+            <div class="sheet-grid">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="score-orbit">
+                <strong>92</strong>
+                <small>ATS</small>
+            </div>
+        </div>
+        <div class="floating-card card-one">Skill match +68%</div>
+        <div class="floating-card card-two">12 suggestions ready</div>
+    </div>
+</section>
+
+<section class="about-strip">
+    <div>
+        <span class="section-kicker">About</span>
+        <h2>From basic resume checker to polished AI career dashboard.</h2>
+    </div>
+    <p>This web app reads PDF resumes, detects important sections, compares skills against real job roles, checks ATS readiness, and converts raw resume text into practical next steps.</p>
+</section>
+
+<section class="features section-band" id="features">
+    <span class="section-kicker">Features</span>
+    <h2>Everything judges expect from a real startup-style analyzer.</h2>
+    <div class="feature-grid">
+        <article class="feature-card glass"><span>📊</span><h3>Resume Scoring</h3><p>Weighted score out of 100 with skill, grammar, ATS, section, and length signals.</p></article>
+        <article class="feature-card glass"><span>🎯</span><h3>Job Role Match</h3><p>Compare against Data Scientist, Web Developer, AI Engineer, Cyber Security, and more.</p></article>
+        <article class="feature-card glass"><span>🧠</span><h3>Smart Suggestions</h3><p>Get headline, summary, project ideas, missing technologies, and career advice.</p></article>
+        <article class="feature-card glass"><span>✅</span><h3>ATS Compatibility</h3><p>Detect missing contact links, dense paragraphs, weak keywords, and formatting issues.</p></article>
+        <article class="feature-card glass"><span>📄</span><h3>Resume Preview</h3><p>Preview extracted resume text directly in the dashboard for transparency.</p></article>
+        <article class="feature-card glass"><span>⬇</span><h3>Download Report</h3><p>Export a clean analysis report for revision planning and project demonstrations.</p></article>
+    </div>
+</section>
+
+<section class="roles-strip">
+    <h2>Supported Job Roles</h2>
+    <div class="role-pills">
+        {% for role in roles %}
+            <span>{{ role }}</span>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,292 @@
+{% extends "base.html" %}
+{% block title %}Analysis Dashboard | Smart Resume Analyzer{% endblock %}
+
+{% block content %}
+<section class="dashboard-head">
+    <div>
+        <span class="section-kicker">Analysis Dashboard</span>
+        <h1>{{ filename }}</h1>
+        <p>{{ analysis.selected_role }} · {{ analysis.candidate_type }} · {{ analysis.word_count }} words · {{ analysis.created_at }}</p>
+    </div>
+    <div class="dashboard-actions">
+        <a class="btn ghost" href="{{ url_for('uploaded_file', filename=uploaded_file) }}" target="_blank">Preview PDF</a>
+        <a class="btn primary" href="{{ url_for('download_report', report_id=analysis.id) }}">Download Report</a>
+        <a class="btn ghost" href="{{ url_for('download_report_pdf', report_id=analysis.id) }}">PDF Report</a>
+        <a class="btn ghost" href="{{ url_for('download_roadmap', report_id=analysis.id) }}">Skill Roadmap</a>
+        <a class="btn ghost" href="{{ url_for('download_interview', report_id=analysis.id) }}">Interview Questions</a>
+    </div>
+</section>
+
+<section class="role-intelligence glass">
+    <div>
+        <span class="section-kicker">Dynamic Role Intelligence</span>
+        <h2>{{ analysis.selected_role }}</h2>
+        <p>{{ analysis.role_source }}</p>
+    </div>
+    <div class="tag-cloud">
+        {% for skill in analysis.expected_role_skills[:14] %}
+            <span>{{ skill }}</span>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="score-grid">
+    <div class="score-card glass" data-score="{{ analysis.scores.resume }}">
+        <span>Resume Score</span><strong>{{ analysis.scores.resume }}</strong><small>/100</small>
+        <div class="ring"></div>
+    </div>
+    <div class="score-card glass" data-score="{{ analysis.scores.ats }}">
+        <span>ATS Score</span><strong>{{ analysis.scores.ats }}</strong><small>/100</small>
+        <div class="ring"></div>
+    </div>
+    <div class="score-card glass" data-score="{{ analysis.role_match.percentage }}">
+        <span>Skill Match</span><strong>{{ analysis.role_match.percentage }}</strong><small>%</small>
+        <div class="ring"></div>
+    </div>
+    <div class="score-card glass" data-score="{{ analysis.scores.hiring_chance }}">
+        <span>Hiring Chance</span><strong>{{ analysis.scores.hiring_chance }}</strong><small>%</small>
+        <div class="ring"></div>
+    </div>
+</section>
+
+<section class="dashboard-grid">
+    <article class="panel glass">
+        <h2>Smart AI Role Detection</h2>
+        <div class="role-rank-list">
+            {% for item in analysis.top_role_suggestions %}
+                <div>
+                    <span>{{ item.role }}</span>
+                    <strong>{{ item.match }}%</strong>
+                    <small>{{ item.matched|join(', ') if item.matched else 'Build more role keywords' }}</small>
+                </div>
+            {% endfor %}
+        </div>
+    </article>
+    <article class="panel glass">
+        <h2>Resume Strength Meter</h2>
+        <div class="strength-meter" data-score="{{ analysis.scores.resume }}">
+            <strong>{{ analysis.scores.resume }}%</strong>
+            <span>Overall resume strength</span>
+        </div>
+    </article>
+</section>
+
+<section class="dashboard-grid">
+    <article class="panel glass">
+        <h2>Detected Skills</h2>
+        <div class="tag-cloud">
+            {% for skill in analysis.skills_found %}
+                <span>{{ skill }}</span>
+            {% else %}
+                <span>No direct skill keywords detected</span>
+            {% endfor %}
+        </div>
+    </article>
+
+    <article class="panel glass">
+        <h2>Missing Skills for {{ analysis.selected_role }}</h2>
+        <div class="tag-cloud warning">
+            {% for skill in analysis.missing_skills[:12] %}
+                <span>{{ skill }}</span>
+            {% else %}
+                <span>Great coverage for this role</span>
+            {% endfor %}
+        </div>
+    </article>
+
+    <article class="panel glass">
+        <h2>Section Detection</h2>
+        <div class="section-list">
+            {% for section, exists in analysis.sections.present.items() %}
+                <div><span>{{ section }}</span><strong class="{{ 'ok' if exists else 'bad' }}">{{ 'Present' if exists else 'Missing' }}</strong></div>
+            {% endfor %}
+        </div>
+    </article>
+
+    <article class="panel glass">
+        <h2>Charts</h2>
+        <div class="bar-list">
+            <div><span>Resume</span><div><i style="width: {{ analysis.scores.resume }}%"></i></div><b>{{ analysis.scores.resume }}%</b></div>
+            <div><span>ATS</span><div><i style="width: {{ analysis.scores.ats }}%"></i></div><b>{{ analysis.scores.ats }}%</b></div>
+            <div><span>Skills</span><div><i style="width: {{ analysis.role_match.percentage }}%"></i></div><b>{{ analysis.role_match.percentage }}%</b></div>
+            <div><span>Grammar</span><div><i style="width: {{ analysis.scores.grammar }}%"></i></div><b>{{ analysis.scores.grammar }}%</b></div>
+        </div>
+    </article>
+</section>
+
+<section class="dashboard-grid">
+    <article class="panel glass">
+        <h2>Section Quality Analysis</h2>
+        <div class="bar-list section-quality">
+            {% for name, item in analysis.section_quality.items() %}
+                <div><span>{{ name }}</span><div><i style="width: {{ item.score }}%"></i></div><b>{{ item.score }}%</b></div>
+                <p>{{ item.tip }}</p>
+            {% endfor %}
+        </div>
+    </article>
+    <article class="panel glass">
+        <h2>Better Visualization</h2>
+        <div class="radar-card" style="--resume: {{ analysis.scores.resume }}%; --ats: {{ analysis.scores.ats }}%; --skills: {{ analysis.role_match.percentage }}%; --grammar: {{ analysis.scores.grammar }}%;">
+            <div class="radar-shape"></div>
+            <div class="radar-labels">
+                <span>Resume</span><span>ATS</span><span>Skills</span><span>Grammar</span>
+            </div>
+        </div>
+    </article>
+</section>
+
+<section class="insights-layout">
+    <div class="panel glass">
+        <h2>Strengths</h2>
+        <ul class="clean-list">
+            {% for item in analysis.strengths %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+    </div>
+    <div class="panel glass">
+        <h2>Weaknesses</h2>
+        <ul class="clean-list">
+            {% for item in analysis.weaknesses %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+    </div>
+    <div class="panel glass">
+        <h2>Suggestions to Improve</h2>
+        <ol class="step-list">
+            {% for item in analysis.suggestions %}<li>{{ item }}</li>{% endfor %}
+        </ol>
+    </div>
+</section>
+
+<section class="dashboard-grid wide">
+    <article class="panel glass">
+        <h2>AI Career Suggestions</h2>
+        <ul class="clean-list">{% for item in analysis.career_suggestions %}<li>{{ item }}</li>{% endfor %}</ul>
+    </article>
+    <article class="panel glass">
+        <h2>Interview Preparation</h2>
+        <ul class="clean-list">{% for item in analysis.interview_tips %}<li>{{ item }}</li>{% endfor %}</ul>
+    </article>
+    <article class="panel glass">
+        <h2>Certifications & Courses</h2>
+        <ul class="clean-list">{% for item in analysis.certifications %}<li>{{ item }}</li>{% endfor %}</ul>
+    </article>
+    <article class="panel glass">
+        <h2>Top Companies Matching Profile</h2>
+        <div class="tag-cloud company">{% for item in analysis.companies %}<span>{{ item }}</span>{% endfor %}</div>
+    </article>
+</section>
+
+<section class="dashboard-grid wide">
+    <article class="panel glass">
+        <h2>Recommended Headline</h2>
+        <p class="highlight-text">{{ analysis.headline }}</p>
+        <h2>Professional Summary Generator</h2>
+        <p>{{ analysis.summary }}</p>
+    </article>
+    <article class="panel glass">
+        <h2>Project Ideas Based on Skills</h2>
+        <ul class="clean-list">{% for item in analysis.project_ideas %}<li>{{ item }}</li>{% endfor %}</ul>
+    </article>
+    <article class="panel glass">
+        <h2>Resume Keyword Optimization</h2>
+        <ul class="clean-list">{% for item in analysis.keyword_optimization %}<li>{{ item }}</li>{% endfor %}</ul>
+        <h2>ATS-Friendly Keywords</h2>
+        <div class="tag-cloud warning">{% for item in analysis.ats_keywords %}<span>{{ item }}</span>{% endfor %}</div>
+    </article>
+    <article class="panel glass">
+        <h2>Quality Checks</h2>
+        <p><strong>Length:</strong> {{ analysis.length_feedback.status }} — {{ analysis.length_feedback.message }}</p>
+        <p><strong>Grammar:</strong> {{ analysis.grammar.issues|join(' ') if analysis.grammar.issues else 'No common grammar issue detected.' }}</p>
+        <p><strong>Repeated Words:</strong>
+            {% for item in analysis.repeated_words %} {{ item.word }} ({{ item.count }}){% else %} None{% endfor %}
+        </p>
+        <p><strong>Weak Action Words:</strong>
+            {% for item in analysis.weak_action_words %} {{ item.weak }} → {{ item.strong }}{% else %} None{% endfor %}
+        </p>
+    </article>
+</section>
+
+<section class="dashboard-grid wide">
+    <article class="panel glass">
+        <h2>AI Skill Recommendation Engine</h2>
+        <div class="tag-cloud">{% for item in analysis.trending_tools %}<span>{{ item }}</span>{% endfor %}</div>
+    </article>
+    <article class="panel glass">
+        <h2>Resume Improvement Assistant</h2>
+        {% for item in analysis.sentence_improvements %}
+            <div class="rewrite-card">
+                <small>Before</small>
+                <p>{{ item.before }}</p>
+                <small>After</small>
+                <p><strong>{{ item.after }}</strong></p>
+            </div>
+        {% endfor %}
+    </article>
+    <article class="panel glass">
+        <h2>Role-Based Template Suggestion</h2>
+        <p class="highlight-text">{{ analysis.template_suggestion.format }}</p>
+        <p>{{ analysis.template_suggestion.reason }}</p>
+    </article>
+    <article class="panel glass">
+        <h2>AI Career Guidance</h2>
+        <p><strong>Path:</strong> {{ analysis.career_guidance.path }}</p>
+        <p><strong>Salary Trends:</strong> {{ analysis.career_guidance.salary_trend }}</p>
+        <p><strong>Future Demand:</strong> {{ analysis.career_guidance.future_demand }}</p>
+    </article>
+</section>
+
+<section class="dashboard-grid">
+    <article class="panel glass">
+        <h2>Learning Roadmap Generator</h2>
+        <div class="roadmap">
+            {% for stage in analysis.learning_roadmap %}
+                <div>
+                    <strong>{{ stage.level }}</strong>
+                    <ul class="clean-list">{% for item in stage['items'] %}<li>{{ item }}</li>{% endfor %}</ul>
+                </div>
+            {% endfor %}
+        </div>
+    </article>
+    <article class="panel glass">
+        <h2>Interview Preparation Module</h2>
+        <h3>HR Questions</h3>
+        <ul class="clean-list">{% for item in analysis.interview_questions.hr %}<li>{{ item }}</li>{% endfor %}</ul>
+        <h3>Technical Questions</h3>
+        <ul class="clean-list">{% for item in analysis.interview_questions.technical %}<li>{{ item }}</li>{% endfor %}</ul>
+    </article>
+</section>
+
+<section class="panel glass smart-panel">
+    <span class="section-kicker">Smart Suggestions Panel</span>
+    <h2>Next best improvements</h2>
+    <div class="smart-panel-grid">
+        {% for title, items in analysis.smart_panel.items() %}
+            <div>
+                <h3>{{ title }}</h3>
+                <ul class="clean-list">{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul>
+            </div>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="panel glass resume-preview">
+    <h2>Resume Preview</h2>
+    <pre>{{ analysis.resume_preview }}</pre>
+</section>
+
+<section class="chatbot glass">
+    <div>
+        <h2>AI Chatbot Assistant</h2>
+        <p>Ask for quick guidance based on this analysis.</p>
+    </div>
+    <div class="chat-box">
+        <div class="chat-log">
+            <p><strong>Assistant:</strong> Try improving the first missing skill and adding one metric-driven project bullet.</p>
+        </div>
+        <div class="chat-controls">
+            <input type="text" placeholder="Ask: How can I improve my resume?">
+            <button class="btn ghost" type="button">Ask</button>
+            <button class="btn ghost voice-btn" type="button">Voice</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

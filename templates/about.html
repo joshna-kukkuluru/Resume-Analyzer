@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}About | Smart Resume Analyzer{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <span class="section-kicker">About</span>
+    <h1>Built for impressive resume analysis demos.</h1>
+    <p>This project combines Flask, PDF parsing, heuristic AI-style analysis, responsive design, dashboards, and downloadable reports into one complete website.</p>
+</section>
+
+<section class="about-grid">
+    <article class="panel glass">
+        <h2>How it Works</h2>
+        <ol class="step-list">
+            <li>User uploads a PDF resume from the website.</li>
+            <li>Flask securely stores the file and extracts resume text.</li>
+            <li>The analyzer checks skills, sections, grammar, ATS signals, role fit, and keyword quality.</li>
+            <li>The dashboard shows scores, charts, suggestions, and a downloadable report.</li>
+        </ol>
+    </article>
+    <article class="panel glass">
+        <h2>Bonus Features Included</h2>
+        <ul class="clean-list">
+            <li>Light and dark mode</li>
+            <li>Voice assistant button using browser speech synthesis</li>
+            <li>Simple chatbot-style guidance widget</li>
+            <li>Resume history-ready report files</li>
+            <li>Multi-role skill comparison and template recommendations</li>
+        </ul>
+    </article>
+</section>
+{% endblock %}

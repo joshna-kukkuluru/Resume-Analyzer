@@ -1,0 +1,411 @@
+{
+  "filename": "Lakshmanarao_Karaka_DevOps.pdf",
+  "analysis": {
+    "id": "4a374494-ca04-407f-9d8e-2e420d10a5c9",
+    "created_at": "07 May 2026, 08:55 PM",
+    "selected_role": "AWS DEVOPS ENGINEER",
+    "word_count": 634,
+    "candidate_type": "Experienced",
+    "scores": {
+      "resume": 90,
+      "ats": 100,
+      "grammar": 76,
+      "skill": 100,
+      "section": 83,
+      "hiring_chance": 90
+    },
+    "skills_found": [
+      "aws",
+      "ci/cd",
+      "devops",
+      "docker",
+      "ec2",
+      "git",
+      "github",
+      "grafana",
+      "iam",
+      "incident response",
+      "jenkins",
+      "kubernetes",
+      "lambda",
+      "linux",
+      "prometheus",
+      "python",
+      "routing",
+      "s3",
+      "security",
+      "terraform",
+      "testing",
+      "vpc"
+    ],
+    "missing_skills": [
+      "ansible",
+      "cloudformation"
+    ],
+    "recommended_skills": [
+      "ansible",
+      "cloudformation"
+    ],
+    "role_match": {
+      "role": "AWS DEVOPS ENGINEER",
+      "percentage": 88,
+      "matched": [
+        "aws",
+        "ci/cd",
+        "devops",
+        "docker",
+        "ec2",
+        "grafana",
+        "iam",
+        "jenkins",
+        "kubernetes",
+        "lambda",
+        "linux",
+        "prometheus",
+        "s3",
+        "terraform",
+        "vpc"
+      ],
+      "missing": [
+        "ansible",
+        "cloudformation"
+      ],
+      "recommended": [
+        "ansible",
+        "cloudformation"
+      ],
+      "certifications": [
+        "AWS Cloud Practitioner",
+        "AWS Solutions Architect Associate",
+        "Docker Certified Associate",
+        "HashiCorp Terraform Associate"
+      ],
+      "companies": [
+        "Amazon Web Services",
+        "Microsoft",
+        "Accenture",
+        "TCS Cloud",
+        "Deloitte"
+      ],
+      "project_ideas": [
+        "Deploy a containerized app on AWS with CI/CD",
+        "Build infrastructure using Terraform",
+        "Create a monitoring dashboard with Prometheus and Grafana"
+      ],
+      "source": "Custom role generated from keyword intelligence",
+      "matched_domains": [
+        "aws",
+        "devops"
+      ],
+      "expected_skills": [
+        "ansible",
+        "aws",
+        "ci/cd",
+        "cloudformation",
+        "devops",
+        "docker",
+        "ec2",
+        "grafana",
+        "iam",
+        "jenkins",
+        "kubernetes",
+        "lambda",
+        "linux",
+        "prometheus",
+        "s3",
+        "terraform",
+        "vpc"
+      ]
+    },
+    "role_source": "Custom role generated from keyword intelligence",
+    "expected_role_skills": [
+      "ansible",
+      "aws",
+      "ci/cd",
+      "cloudformation",
+      "devops",
+      "docker",
+      "ec2",
+      "grafana",
+      "iam",
+      "jenkins",
+      "kubernetes",
+      "lambda",
+      "linux",
+      "prometheus",
+      "s3",
+      "terraform",
+      "vpc"
+    ],
+    "top_role_suggestions": [
+      {
+        "role": "DevOps Engineer",
+        "match": 90,
+        "matched": [
+          "ci/cd",
+          "devops",
+          "docker",
+          "grafana",
+          "jenkins"
+        ]
+      },
+      {
+        "role": "AWS Cloud Engineer",
+        "match": 71,
+        "matched": [
+          "aws",
+          "docker",
+          "ec2",
+          "iam",
+          "kubernetes"
+        ]
+      },
+      {
+        "role": "Software Engineer",
+        "match": 38,
+        "matched": [
+          "docker",
+          "git",
+          "linux",
+          "python",
+          "testing"
+        ]
+      }
+    ],
+    "sections": {
+      "present": {
+        "Education": true,
+        "Skills": true,
+        "Projects": false,
+        "Experience": true,
+        "Certifications": true,
+        "Achievements": true
+      },
+      "missing": [
+        "Projects"
+      ]
+    },
+    "section_quality": {
+      "Skills": {
+        "score": 88,
+        "tip": "Group skills by language, framework, cloud, tools, and soft skills."
+      },
+      "Projects": {
+        "score": 35,
+        "tip": "Add 2-3 bullets per project with problem, tools, and measurable result."
+      },
+      "Experience": {
+        "score": 82,
+        "tip": "Start bullets with strong verbs and include business or technical impact."
+      },
+      "Education": {
+        "score": 86,
+        "tip": "Mention degree, institution, dates, CGPA if strong, and relevant coursework."
+      },
+      "Certifications": {
+        "score": 80,
+        "tip": "Add role-specific certifications or verified online course credentials."
+      }
+    },
+    "grammar": {
+      "issues": [
+        "Capitalize the pronoun 'I'.",
+        "Shorten long sentences for better readability."
+      ],
+      "score": 76
+    },
+    "repeated_words": [
+      {
+        "word": "devops",
+        "count": 8
+      },
+      {
+        "word": "cloud",
+        "count": 7
+      },
+      {
+        "word": "infrastructure",
+        "count": 7
+      },
+      {
+        "word": "terraform",
+        "count": 6
+      },
+      {
+        "word": "managing",
+        "count": 5
+      },
+      {
+        "word": "code",
+        "count": 5
+      },
+      {
+        "word": "pipelines",
+        "count": 5
+      },
+      {
+        "word": "using",
+        "count": 5
+      }
+    ],
+    "weak_action_words": [
+      {
+        "weak": "helped",
+        "strong": "collaborated",
+        "count": 1
+      }
+    ],
+    "formatting_issues": [],
+    "length_feedback": {
+      "status": "Good",
+      "message": "Resume length is suitable for most ATS and recruiter reviews."
+    },
+    "strengths": [
+      "Detected 22 relevant skills including aws, ci/cd, devops, docker, ec2.",
+      "ATS readability looks strong with clear keyword signals."
+    ],
+    "weaknesses": [
+      "Missing important resume sections: Projects.",
+      "Grammar and readability need polishing."
+    ],
+    "suggestions": [
+      "Add role keywords such as ansible, cloudformation in skills, projects, or experience.",
+      "Create clear sections for Projects.",
+      "Replace weak wording like 'helped' with stronger verbs such as 'collaborated'.",
+      "Use measurable achievements, for example 'improved model accuracy by 12%' or 'reduced page load time by 30%'.",
+      "Mirror important job description keywords naturally in the summary, skills, and project bullets."
+    ],
+    "career_suggestions": [
+      "Prioritize learning ansible, cloudformation over the next 30 days.",
+      "Build one portfolio project that solves a real aws devops engineer problem from data collection to final presentation.",
+      "Add measurable outcomes to each project or internship bullet.",
+      "Keep a one-page version ready for campus placements and a detailed version for experienced applications."
+    ],
+    "interview_tips": [
+      "Prepare a 60-second answer for 'Tell me about yourself' tailored to AWS DEVOPS ENGINEER.",
+      "Practice explaining your best project with problem, approach, tools, result, and lessons learned.",
+      "Review role-specific fundamentals and keep 2-3 stories ready for teamwork, challenge, and leadership questions."
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "AWS Solutions Architect Associate",
+      "Docker Certified Associate",
+      "HashiCorp Terraform Associate"
+    ],
+    "companies": [
+      "Amazon Web Services",
+      "Microsoft",
+      "Accenture",
+      "TCS Cloud",
+      "Deloitte"
+    ],
+    "project_ideas": [
+      "Deploy a containerized app on AWS with CI/CD",
+      "Build infrastructure using Terraform",
+      "Create a monitoring dashboard with Prometheus and Grafana"
+    ],
+    "headline": "Results-driven AWS DEVOPS ENGINEER with strengths in aws, ci/cd, devops",
+    "summary": "Professional targeting AWS DEVOPS ENGINEER opportunities with hands-on exposure to aws, ci/cd, devops, docker, ec2, git. Focused on building practical solutions, communicating clearly, and improving outcomes through measurable work.",
+    "keyword_optimization": [
+      "Use keyword 'ansible' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'cloudformation' naturally in a project, skill, or experience bullet."
+    ],
+    "ats_keywords": [
+      "ansible",
+      "cloudformation"
+    ],
+    "trending_tools": [
+      "EC2",
+      "S3",
+      "Lambda",
+      "IAM",
+      "VPC",
+      "CloudWatch",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Jenkins"
+    ],
+    "sentence_improvements": [
+      {
+        "before": "Helped on aws devops engineer tasks.",
+        "after": "Collaborated aws devops engineer solutions with measurable results."
+      }
+    ],
+    "learning_roadmap": [
+      {
+        "level": "Beginner",
+        "items": [
+          "Understand fundamentals of AWS DEVOPS ENGINEER",
+          "Learn ansible",
+          "Create a clean resume skills section"
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "items": [
+          "Build projects using ansible, cloudformation",
+          "Add GitHub documentation",
+          "Practice role-specific interview questions"
+        ]
+      },
+      {
+        "level": "Advanced",
+        "items": [
+          "Deploy or publish a portfolio project",
+          "Add metrics and case studies",
+          "Apply to targeted companies with tailored keywords"
+        ]
+      }
+    ],
+    "interview_questions": {
+      "hr": [
+        "Tell me about yourself and why you are targeting this role.",
+        "Describe a challenge you faced in a project and how you solved it.",
+        "Why should we hire you for this position?",
+        "Where do you see your career moving in the next two years?"
+      ],
+      "technical": [
+        "Explain a project where you used ansible.",
+        "Explain a project where you used aws.",
+        "Explain a project where you used ci/cd.",
+        "Explain a project where you used cloudformation.",
+        "How would you design a practical solution for a common aws devops engineer problem?"
+      ]
+    },
+    "template_suggestion": {
+      "format": "Technical one-page ATS resume",
+      "reason": "Engineering roles need tools, project architecture, measurable impact, and clean ATS parsing."
+    },
+    "career_guidance": {
+      "path": "Start with core aws devops engineer skills, build 2 portfolio projects, earn one trusted certification, then apply to focused entry or associate roles.",
+      "salary_trend": "Demand is strongest for candidates who combine role skills with cloud, automation, analytics, or AI literacy.",
+      "future_demand": "Future-ready resumes should show adaptability, deployed projects, collaboration, and measurable impact.",
+      "certification_focus": [
+        "AWS Cloud Practitioner",
+        "AWS Solutions Architect Associate",
+        "Docker Certified Associate"
+      ]
+    },
+    "smart_panel": {
+      "Improve these skills": [
+        "ansible",
+        "cloudformation"
+      ],
+      "Add these certifications": [
+        "AWS Cloud Practitioner",
+        "AWS Solutions Architect Associate",
+        "Docker Certified Associate"
+      ],
+      "Add these projects": [
+        "Deploy a containerized app on AWS with CI/CD",
+        "Build infrastructure using Terraform",
+        "Create a monitoring dashboard with Prometheus and Grafana"
+      ],
+      "Improve your summary": [
+        "Professional targeting AWS DEVOPS ENGINEER opportunities with hands-on exposure to aws, ci/cd, devops, docker, ec2, git. Focused on building practical solutions, communicating clearly, and improving outcomes through measurable work."
+      ]
+    },
+    "resume_preview": "LAKSHMANARAO  KARAKA  \nAWS  DEVOPS  ENGINEER  \nAddress: \nPhone: \nEmail:  \nSUMMARY  Hyderabad,  Telangana  \n+91 9494675257  \nlakshmanaraokaraka@gmail.com  \n \n \n \nI\u2019m a passionate DevOps and AWS Cloud Engineer with around 3. 10 years of experience in building, \nautomating,  and managing  scalable  cloud  environments.  I enjoy  working  in collaborative  teams  that \nfocus on continuous improvement, automation, and efficiency. My goal is to enhance system \nreliability, scalability, and performance by applying modern DevOps practices such as CI/CD, \ncontainerization, and Infrastructure as Code.  \n \nPROFESSIONAL  EXPERIENCE  \nAWS DevOps  Engineer  at Infosys  MAR  2022  - Present  \n \nProject  #01 AUG 2022  - Present  \nCloud  & DevOps  Implementation  for Briscoe  Group  \nProject  Overview:  \nBriscoe  Group  is a leading  retail  company  with 92 stores  across  New Zealand,  aims to modernize \nits IT infrastructure by implementing a cloud -based DevOps Framework. The project focuses on \nautomating  deployments,  optimizing  cloud  resources  and enhancing  system  resilience  to support \nseamless online and in store shopping experiences.  \n \nRoles  and Responsibilities  \n \n\u2022 Built and maintained  CI/CD  pipelines  using  Jenkins,  integrated  with Git, SonarQube , and  \nTerraform , enhancing  deployment  efficiency  by nearly  30%.  \n\u2022 Implemented  Infrastructure  as Code  (IaC)  using  Terraform  modules , improving \nenvironment consistency and reducing provisioning errors.  \n\u2022 Configured  Prometheus,  Grafana,  and AWS  CloudWatch  for centralized  monitoring, \nimproving incident response times and observability.  \n\u2022 Managed  critical  AWS  Services  such as EC2, S3, RDS,  IAM,  Lambda,  CloudFront,  ALB, \nNLB, and VPC Peering to ensure scalable and secure infrastructure.  \n\u2022 Enhanced  Git branching  strategies  to streamline  development  workflows  and reduce  merge \nconflicts across multiple teams by 25%.  \n\u2022 Applied  Shift  Left principles  by introducing  code testing  and quality  checks  early in the \nCI/CD  lifecycle.  \n\u2022 Focused  on optimizing  Docker  images  and implementing  secure,  reusable  Terraform \nmodules to improve efficiency and maintainability.  \n\u2022 Designed  and implemented  end-to-end CI/CD  pipelines  using  Jenkins , automating \nbuild,  test, and deployment  stages.  \n\u2022 Created  modular  Terraform  templates  for consistent  AWS  provisioning  across  multiple \nenvironments.  \n\u2022 Containerized  monolithic  applications  into Docker  images  and deployed  them to Kubernetes  \nclusters,  improving  scalability  and reducing  downtime.  \n\u2022 Configured  SonarQube  integration  in pipelines  to ensure  automated  code quality  and security \nscans.  \n\u2022 Implemented  Prometheus  and Grafana  dashboards  for real-time infrastructure  and \napplication monitoring.  \n\u2022 Wrote  and maintained  shell  scripts  for automation,  health  checks,  and routine \ninfrastructure operations.  \n\u2022 Helped  implement  centralized  pipelines  and contributed  to branching  strategy  improvements \nfor streamlined releases.  \n\u2022 Coordinated  with Dev and QA teams  to troubleshoot  build and deployment  issues, \nimproving delivery timelines.  \n\u2022 Managing  and restoring  data from backups  or snapshots.  \n\u2022 Automated  deployment,  cleanup,  and backup  processes  using  Linux  shell scripting,  reducing \nmanual intervention.  \n\u2022 Implemented  Jenkins  security  best practices  including  role-based  access  control,  encrypted \ncredential management,"
+  }
+}

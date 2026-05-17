@@ -1,0 +1,351 @@
+{
+  "filename": "sample.pdf",
+  "analysis": {
+    "id": "9cc18653-1e8a-448c-8def-05d60a23a82f",
+    "created_at": "07 May 2026, 08:49 PM",
+    "selected_role": "DevOps Engineer",
+    "word_count": 31,
+    "candidate_type": "Experienced",
+    "scores": {
+      "resume": 75,
+      "ats": 82,
+      "grammar": 100,
+      "skill": 70,
+      "section": 83,
+      "hiring_chance": 65
+    },
+    "skills_found": [
+      "aws",
+      "docker",
+      "ec2",
+      "github",
+      "kubernetes",
+      "lambda",
+      "linux",
+      "python",
+      "s3",
+      "terraform"
+    ],
+    "missing_skills": [
+      "ansible",
+      "ci/cd",
+      "devops",
+      "grafana",
+      "jenkins",
+      "prometheus"
+    ],
+    "recommended_skills": [
+      "ansible",
+      "ci/cd",
+      "devops",
+      "grafana",
+      "jenkins",
+      "prometheus"
+    ],
+    "role_match": {
+      "role": "DevOps Engineer",
+      "percentage": 40,
+      "matched": [
+        "docker",
+        "kubernetes",
+        "linux",
+        "terraform"
+      ],
+      "missing": [
+        "ansible",
+        "ci/cd",
+        "devops",
+        "grafana",
+        "jenkins",
+        "prometheus"
+      ],
+      "recommended": [
+        "ansible",
+        "ci/cd",
+        "devops",
+        "grafana",
+        "jenkins",
+        "prometheus"
+      ],
+      "certifications": [
+        "Docker Certified Associate",
+        "HashiCorp Terraform Associate"
+      ],
+      "companies": [
+        "Amazon Web Services",
+        "Microsoft",
+        "Accenture",
+        "TCS Cloud",
+        "Deloitte"
+      ],
+      "project_ideas": [
+        "Deploy a containerized app on AWS with CI/CD",
+        "Build infrastructure using Terraform",
+        "Create a monitoring dashboard with Prometheus and Grafana"
+      ],
+      "source": "Custom role generated from keyword intelligence",
+      "matched_domains": [
+        "devops"
+      ],
+      "expected_skills": [
+        "ansible",
+        "ci/cd",
+        "devops",
+        "docker",
+        "grafana",
+        "jenkins",
+        "kubernetes",
+        "linux",
+        "prometheus",
+        "terraform"
+      ]
+    },
+    "role_source": "Custom role generated from keyword intelligence",
+    "expected_role_skills": [
+      "ansible",
+      "ci/cd",
+      "devops",
+      "docker",
+      "grafana",
+      "jenkins",
+      "kubernetes",
+      "linux",
+      "prometheus",
+      "terraform"
+    ],
+    "top_role_suggestions": [
+      {
+        "role": "AWS Cloud Engineer",
+        "match": 57,
+        "matched": [
+          "aws",
+          "docker",
+          "ec2",
+          "kubernetes",
+          "lambda"
+        ]
+      },
+      {
+        "role": "DevOps Engineer",
+        "match": 40,
+        "matched": [
+          "docker",
+          "kubernetes",
+          "linux",
+          "terraform"
+        ]
+      },
+      {
+        "role": "Ethical Hacker",
+        "match": 29,
+        "matched": [
+          "linux",
+          "python"
+        ]
+      }
+    ],
+    "sections": {
+      "present": {
+        "Education": true,
+        "Skills": true,
+        "Projects": true,
+        "Experience": true,
+        "Certifications": true,
+        "Achievements": false
+      },
+      "missing": [
+        "Achievements"
+      ]
+    },
+    "section_quality": {
+      "Skills": {
+        "score": 88,
+        "tip": "Group skills by language, framework, cloud, tools, and soft skills."
+      },
+      "Projects": {
+        "score": 84,
+        "tip": "Add 2-3 bullets per project with problem, tools, and measurable result."
+      },
+      "Experience": {
+        "score": 58,
+        "tip": "Start bullets with strong verbs and include business or technical impact."
+      },
+      "Education": {
+        "score": 86,
+        "tip": "Mention degree, institution, dates, CGPA if strong, and relevant coursework."
+      },
+      "Certifications": {
+        "score": 80,
+        "tip": "Add role-specific certifications or verified online course credentials."
+      }
+    },
+    "grammar": {
+      "issues": [],
+      "score": 100
+    },
+    "repeated_words": [],
+    "weak_action_words": [],
+    "formatting_issues": [
+      "Add a reachable phone number in the header.",
+      "Use concise bullets to make achievements easy to scan."
+    ],
+    "length_feedback": {
+      "status": "Too Short",
+      "message": "Add stronger project, impact, and responsibility details."
+    },
+    "strengths": [
+      "Detected 10 relevant skills including aws, docker, ec2, github, kubernetes.",
+      "ATS readability looks strong with clear keyword signals.",
+      "Project section helps demonstrate practical ability."
+    ],
+    "weaknesses": [
+      "Missing important resume sections: Achievements.",
+      "Add a reachable phone number in the header.",
+      "Use concise bullets to make achievements easy to scan.",
+      "Skill alignment is below the target level for DevOps Engineer."
+    ],
+    "suggestions": [
+      "Add role keywords such as ansible, ci/cd, devops, grafana, jenkins in skills, projects, or experience.",
+      "Create clear sections for Achievements.",
+      "Expand project descriptions using action, task, result, and measurable impact.",
+      "Fix formatting basics first: Add a reachable phone number in the header.",
+      "Use measurable achievements, for example 'improved model accuracy by 12%' or 'reduced page load time by 30%'.",
+      "Mirror important job description keywords naturally in the summary, skills, and project bullets."
+    ],
+    "career_suggestions": [
+      "Prioritize learning ansible, ci/cd, devops over the next 30 days.",
+      "Build one portfolio project that solves a real devops engineer problem from data collection to final presentation.",
+      "Add measurable outcomes to each project or internship bullet.",
+      "Keep a one-page version ready for campus placements and a detailed version for experienced applications."
+    ],
+    "interview_tips": [
+      "Prepare a 60-second answer for 'Tell me about yourself' tailored to DevOps Engineer.",
+      "Practice explaining your best project with problem, approach, tools, result, and lessons learned.",
+      "Review role-specific fundamentals and keep 2-3 stories ready for teamwork, challenge, and leadership questions."
+    ],
+    "certifications": [
+      "Docker Certified Associate",
+      "HashiCorp Terraform Associate"
+    ],
+    "companies": [
+      "Amazon Web Services",
+      "Microsoft",
+      "Accenture",
+      "TCS Cloud",
+      "Deloitte"
+    ],
+    "project_ideas": [
+      "Deploy a containerized app on AWS with CI/CD",
+      "Build infrastructure using Terraform",
+      "Create a monitoring dashboard with Prometheus and Grafana"
+    ],
+    "headline": "Results-driven DevOps Engineer with strengths in aws, docker, ec2",
+    "summary": "Professional targeting DevOps Engineer opportunities with hands-on exposure to aws, docker, ec2, github, kubernetes, lambda. Focused on building practical solutions, communicating clearly, and improving outcomes through measurable work.",
+    "keyword_optimization": [
+      "Use keyword 'ansible' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'ci/cd' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'devops' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'grafana' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'jenkins' naturally in a project, skill, or experience bullet.",
+      "Use keyword 'prometheus' naturally in a project, skill, or experience bullet."
+    ],
+    "ats_keywords": [
+      "ansible",
+      "ci/cd",
+      "devops",
+      "grafana",
+      "jenkins",
+      "prometheus"
+    ],
+    "trending_tools": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Jenkins",
+      "Prometheus",
+      "Grafana"
+    ],
+    "sentence_improvements": [
+      {
+        "before": "Worked on multiple academic and technical projects.",
+        "after": "Built role-focused devops engineer projects using clear tools, measurable outcomes, and production-style documentation."
+      }
+    ],
+    "learning_roadmap": [
+      {
+        "level": "Beginner",
+        "items": [
+          "Understand fundamentals of DevOps Engineer",
+          "Learn ansible",
+          "Create a clean resume skills section"
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "items": [
+          "Build projects using ansible, ci/cd, devops",
+          "Add GitHub documentation",
+          "Practice role-specific interview questions"
+        ]
+      },
+      {
+        "level": "Advanced",
+        "items": [
+          "Deploy or publish a portfolio project",
+          "Add metrics and case studies",
+          "Apply to targeted companies with tailored keywords"
+        ]
+      }
+    ],
+    "interview_questions": {
+      "hr": [
+        "Tell me about yourself and why you are targeting this role.",
+        "Describe a challenge you faced in a project and how you solved it.",
+        "Why should we hire you for this position?",
+        "Where do you see your career moving in the next two years?"
+      ],
+      "technical": [
+        "Explain a project where you used ansible.",
+        "Explain a project where you used ci/cd.",
+        "Explain a project where you used devops.",
+        "Explain a project where you used docker.",
+        "How would you design a practical solution for a common devops engineer problem?"
+      ]
+    },
+    "template_suggestion": {
+      "format": "Technical one-page ATS resume",
+      "reason": "Engineering roles need tools, project architecture, measurable impact, and clean ATS parsing."
+    },
+    "career_guidance": {
+      "path": "Start with core devops engineer skills, build 2 portfolio projects, earn one trusted certification, then apply to focused entry or associate roles.",
+      "salary_trend": "Demand is strongest for candidates who combine role skills with cloud, automation, analytics, or AI literacy.",
+      "future_demand": "Future-ready resumes should show adaptability, deployed projects, collaboration, and measurable impact.",
+      "certification_focus": [
+        "Docker Certified Associate",
+        "HashiCorp Terraform Associate"
+      ]
+    },
+    "smart_panel": {
+      "Improve these skills": [
+        "ansible",
+        "ci/cd",
+        "devops",
+        "grafana",
+        "jenkins"
+      ],
+      "Add these certifications": [
+        "Docker Certified Associate",
+        "HashiCorp Terraform Associate"
+      ],
+      "Add these projects": [
+        "Deploy a containerized app on AWS with CI/CD",
+        "Build infrastructure using Terraform",
+        "Create a monitoring dashboard with Prometheus and Grafana"
+      ],
+      "Improve your summary": [
+        "Professional targeting DevOps Engineer opportunities with hands-on exposure to aws, docker, ec2, github, kubernetes, lambda. Focused on building practical solutions, communicating clearly, and improving outcomes through measurable work."
+      ]
+    },
+    "resume_preview": "Email hemal@example.com linkedin github Education BTech Skills AWS Docker Kubernetes Terraform Python Linux Projects deployed app on AWS EC2 S3 Lambda improved uptime by 20% Experience internship Certifications AWS"
+  }
+}
